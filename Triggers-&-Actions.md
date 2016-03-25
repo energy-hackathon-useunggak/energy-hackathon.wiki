@@ -9,6 +9,10 @@
 ## Usage(Watt)
 - $minute 분 동안, $(평균/합)이 $(이상/미만)일 때
 
+## Weather (not MVP)
+
+## Web Hook (not MVP)
+
 #Actions
 
 - Device On
