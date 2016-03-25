@@ -1,3 +1,5 @@
+
+``` javascript
 var DeviceSchema = new Schema({
   name: String,
   user: {type: mongoose.Schema.ObjectId,ref: 'User'},
@@ -18,4 +20,4 @@ var RecipeSchema = new Schema({
     value: Number
   }
 });
-
+```
