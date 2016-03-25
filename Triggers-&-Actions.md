@@ -20,6 +20,6 @@
 
 #Actions
 
-- Device On
-- Device Off
-- Device Toggle
+- `Device.on()`
+- `Device.off()`
+- `Device.toggle()`
